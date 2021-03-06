@@ -1,0 +1,1 @@
+![Ecommerce Image](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.fuegoyamana.com%2Fblog%2Faspectos-fundamentales-para-el-ecommerce%2F&psig=AOvVaw3tAxZN1WT79H2CPTQVUmr0&ust=1615117632688000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCLD2oJnMm-8CFQAAAAAdAAAAABAD)Welcome to the app_shop wiki!
